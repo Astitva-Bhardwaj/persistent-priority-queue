@@ -1,0 +1,28 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "A persistent priority queue backed by an indexed dual binary heap, with PostgreSQL or file-based durable storage.",
+  "main": "module.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.js",
+    "demo": "node demo.js",
+    "init-db": "node scripts/init-db.js",
+    "bench": "node scripts/bench.js"
+  },
+  "keywords": [
+    "priority-queue",
+    "binary-heap",
+    "postgresql",
+    "persistence",
+    "data-structures"
+  ],
+  "author": "",
+  "license": "MIT",
+  "optionalDependencies": {
+    "pg": "^8.23.0"
+  }
+}
